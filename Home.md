@@ -11,7 +11,7 @@ key パラメータにはアプリケーションの API キーが含まれて�
 
 URL の sensor パラメータは必須です。このアプリケーションがユーザーの位置情報を取得するのにセンサー（GPS など）を使用するかどうかを示します。この例では、パラメータの値を true または false に明示的に設定する必要があることを強調するために、set_to_true_or_false を変数のままにしています。<br>
 
-## Google Maps API の読み込み<br>
+## API の非同期読み込み<br>
  Maps API JavaScript コードは、ページの読み込みの完了後に読み込むか、オンデマンドで読み込むことができます。これを行うには、独自の script タグを window.onload イベントへのレスポンスや関数コールに挿入します。さらに、Maps JavaScript API ブートストラップに対し、Maps JavaScript API コードが完全に読み込まれてからアプリケーション コードを実行するように指示する必要があります。そのためには、callback パラメータを使用します。このパラメータは、API の読み込み完了後に実行する関数を引数として受け取ります。
 
 次のコードは、ページが完全に読み込まれてから Maps API を読み込み（window.onload を使用）、ページ内の scriptタグに Maps JavaScript API を書き込むようアプリケーションに指示しています。また、Maps API ブートストラップに callback=initialize を渡すことで、API の読み込みが完了してから initialize() 関数を実行するように、API に指示しています。
