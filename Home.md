@@ -16,3 +16,8 @@ URL の sensor パラメータは必須です。このアプリケーション�
 
 次のコードは、ページが完全に読み込まれてから Maps API を読み込み（window.onload を使用）、ページ内の scriptタグに Maps JavaScript API を書き込むようアプリケーションに指示しています。また、Maps API ブートストラップに callback=initialize を渡すことで、API の読み込みが完了してから initialize() 関数を実行するように、API に指示しています。
  
+## 地図の DOM 要素<br>
+ /<div id="map_canvas" style="width: 100%; height: 100%"></div>
+
+
+
